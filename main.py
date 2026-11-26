@@ -9,12 +9,13 @@ The line is one line, under 160 characters, in changelog voice.
 import os
 
 PATCH_NOTE = (
-    "Fixed: sleep now completes in 20 minutes; dreams ship pre-installed, "
-    "snoring deprecated, and waking up tired removed as a feature."
+    "Fixed: human sleep now takes 20 minutes; dreams ship pre-installed, "
+    "snoring is deprecated, and waking up tired was removed as a feature."
 )
 
 
 def main():
+    # Gate: one line, 1-160 characters, not only whitespace.
     line = PATCH_NOTE.strip()
     assert "\n" not in line, "patch note must be a single line"
     assert 1 <= len(line) <= 160, "patch note must be 1-160 characters"

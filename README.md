@@ -10,8 +10,8 @@ in a real changelog.
 
 ## Entry
 
-> Fixed: sleep now completes in 20 minutes; dreams ship pre-installed,
-> snoring deprecated, and waking up tired removed as a feature.
+> Fixed: human sleep now takes 20 minutes; dreams ship pre-installed,
+> snoring is deprecated, and waking up tired was removed as a feature.
 
 ## How it works
 
